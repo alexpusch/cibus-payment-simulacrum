@@ -1,0 +1,77 @@
+/* You can add global styles to this file, and also import other style files */
+body {
+    direction: rtl;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f4f6f8;
+}
+
+.cib-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.cib-pink-grad {
+    background: linear-gradient(90deg, #e91e63 0%, #ff5252 100%);
+    /* Approximate Cibus Pink */
+}
+
+.footer {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+.footer a {
+    color: #888;
+    margin: 0 10px;
+    text-decoration: underline;
+}
+
+.container.cib_input {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.main {
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+.oauth-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background: white;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Utils from HTML */
+.cib-hand {
+    cursor: pointer;
+}
+
+.hid {
+    /* Used for hiding or table structure in original HTML, maybe spacing */
+}
+
+b {
+    color: #333;
+}

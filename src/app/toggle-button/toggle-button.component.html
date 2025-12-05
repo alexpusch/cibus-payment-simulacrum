@@ -1,0 +1,6 @@
+<div class="ng-toggle-switch-core" [style.background-color]="checked ? 'rgb(34, 32, 76)' : '#ccc'" (click)="toggle()">
+    <div class="ng-toggle-switch-button" [style.transform]="checked ? 'translate(27px, 2px)' : 'translate(2px, 2px)'">
+    </div>
+</div>
+<span class="ng-toggle-switch-label" *ngIf="checked"> ✓ </span>
+<input type="checkbox" (change)="toggle()" [checked]="checked" style="display:none">

@@ -1,0 +1,87 @@
+.split-wrap {
+    background: white;
+    border-radius: 8px;
+    padding: 10px;
+    /* Add styles to match the look */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 10px;
+    vertical-align: middle;
+}
+
+h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #22204c;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 0;
+}
+
+.cib-hand {
+    cursor: pointer;
+}
+
+.split-price {
+    width: 60px;
+    border: none;
+    background: #f9f9f9;
+    padding: 5px;
+    border-radius: 4px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.plus.del img {
+    vertical-align: middle;
+}
+
+.plus.del {
+    display: inline-block;
+    margin-left: 10px;
+}
+
+.invisible {
+    visibility: hidden;
+}
+
+/* Dropdown styles */
+.friend-dropdown {
+    position: absolute;
+    background: white;
+    border: 1px solid #ccc;
+    z-index: 100;
+    width: 200px;
+    max-height: 200px;
+    overflow-y: auto;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.friend-item {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.friend-item:hover {
+    background: #f0f0f0;
+}
+
+.dd-arrow {
+    display: inline-block;
+    border: solid black;
+    border-width: 0 2px 2px 0;
+    padding: 3px;
+    transform: rotate(45deg);
+    -webkit-transform: rotate(45deg);
+    margin-right: 5px;
+    margin-bottom: 2px;
+}
