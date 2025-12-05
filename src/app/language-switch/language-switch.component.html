@@ -1,4 +1,4 @@
-<div>
-    {{ currentLang }}&nbsp;
+<div (click)="languageService.toggleLanguage()" class="cib-hand">
+    {{ languageService.text.switchLang }}&nbsp;
     <img alt="" width="16" height="16" src="./assets/world.webp">
 </div>

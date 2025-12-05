@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { LanguageService } from '../language.service';
 
 @Component({
   selector: 'app-charged-amount',
@@ -6,5 +7,5 @@ import { Component } from '@angular/core';
   styleUrls: ['./charged-amount.component.css']
 })
 export class ChargedAmountComponent {
-
+  constructor(public languageService: LanguageService) { }
 }

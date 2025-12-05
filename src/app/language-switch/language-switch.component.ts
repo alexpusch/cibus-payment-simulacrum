@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { LanguageService } from '../language.service';
 
 @Component({
   selector: 'cib-language-switch',
@@ -6,5 +7,5 @@ import { Component } from '@angular/core';
   styleUrls: ['./language-switch.component.css']
 })
 export class LanguageSwitchComponent {
-  currentLang = 'עברית';
+  constructor(public languageService: LanguageService) { }
 }

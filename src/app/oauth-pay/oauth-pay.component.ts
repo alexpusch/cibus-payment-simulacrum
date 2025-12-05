@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { LanguageService } from '../language.service';
 
 @Component({
   selector: 'app-oauth-pay',
@@ -6,5 +7,5 @@ import { Component } from '@angular/core';
   styleUrls: ['./oauth-pay.component.css']
 })
 export class OauthPayComponent {
-
+  constructor(public languageService: LanguageService) { }
 }

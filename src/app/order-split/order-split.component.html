@@ -3,7 +3,7 @@
     <table>
         <tr>
             <td>
-                <h3> חלוקת התשלום עם חברים </h3>
+                <h3> {{ languageService.text.splitTitle }} </h3>
             </td>
             <td>
                 <app-toggle-button (changed)="toggleSplit($event)"></app-toggle-button>
@@ -22,10 +22,10 @@
             <td>
                 <div class="plus del cib-hand invisible" title="מחיקה"><img src="./assets/o_x.svg" width="16"
                         height="16"></div>
-                <span>החיוב שלי</span>
+                <span>{{ languageService.text.myCharge }}</span>
             </td>
             <td style="direction: rtl!important;">
-                <input title="" type="number" class="split-price" [value]="myShare" readonly>₪
+                <input title="" type="number" class="split-price" [(ngModel)]="myShare">₪
             </td>
         </tr>
     </table>
@@ -54,7 +54,7 @@
 
                 <span *ngIf="!friend.name" class="mat-menu-trigger cib-hand hid"
                     (click)="friend.isOpen = !friend.isOpen">
-                    בחירת חבר/ה <div class="dd-arrow"></div>
+                    {{ languageService.text.chooseFriend }} <div class="dd-arrow"></div>
                 </span>
 
                 <!-- Dropdown Menu (Simplified) -->
@@ -67,7 +67,7 @@
 
             </td>
             <td style="direction: rtl!important;">
-                <input title="" type="number" class="split-price" [id]="'price-' + i" [value]="friend.amount" readonly>₪
+                <input title="" type="number" class="split-price" [id]="'price-' + i" [(ngModel)]="friend.amount">₪
             </td>
         </tr>
     </table>
@@ -82,7 +82,8 @@
         <tr class="hid disabled">
             <td colspan="2">
                 <a (click)="addFriend()" class="cib-hand">
-                    <img src="./assets/oplus.svg" width="20" height="20" class="plus"> הוספת חברים לחלוקה
+                    <img src="./assets/oplus.svg" width="20" height="20" class="plus"> {{
+                    languageService.text.addFriends }}
                 </a>
             </td>
         </tr>

@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { LanguageService } from '../language.service';
 
 interface Friend {
   id: number;
@@ -26,7 +27,7 @@ export class OrderSplitComponent {
     'Gilad Erlich', 'Goni Zahavy'
   ];
 
-  constructor() {
+  constructor(public languageService: LanguageService) {
     this.calculateSplit();
   }
 
