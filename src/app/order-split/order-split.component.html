@@ -81,9 +81,10 @@
                 <hr>
             </td>
         </tr>
-        <tr class="hid disabled">
+        <tr class="hid" [class.disabled]="!canAddFriend()">
             <td colspan="2">
-                <a (click)="addFriend()" class="cib-hand">
+                <a (click)="canAddFriend() && addFriend()" class="cib-hand"
+                    [attr.disabled]="!canAddFriend() ? true : null">
                     <img src="./assets/oplus.svg" width="20" height="20" class="plus"> {{
                     languageService.text.addFriends }}
                 </a>

@@ -81,4 +81,9 @@ export class OrderSplitComponent {
     const selectedNames = this.participants.map(p => p.name).filter(n => n !== null);
     return this.allFriends.filter(f => !selectedNames.includes(f));
   }
+
+  canAddFriend(): boolean {
+    // Can add only if all current participants have a name assigned
+    return this.participants.every(p => p.name !== null);
+  }
 }

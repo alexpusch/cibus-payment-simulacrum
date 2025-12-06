@@ -66,12 +66,20 @@ hr {
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
-.friend-item {
+.friends-menu-item {
+    display: block;
+    width: 100%;
     padding: 10px;
     cursor: pointer;
+    background: none;
+    border: none;
+    text-align: inherit;
+    font: inherit;
+    color: inherit;
+    outline: none;
 }
 
-.friend-item:hover {
+.friends-menu-item:hover {
     background: #f0f0f0;
 }
 
@@ -84,4 +92,9 @@ hr {
     -webkit-transform: rotate(45deg);
     margin-right: 5px;
     margin-bottom: 2px;
+}
+
+.disabled {
+    opacity: 0.5;
+    pointer-events: none;
 }
