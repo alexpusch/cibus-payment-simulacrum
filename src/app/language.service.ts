@@ -4,7 +4,7 @@ export type Language = 'he' | 'en';
 
 export const TRANSLATIONS = {
     he: {
-        greeting: 'היי, Alex Puschinsky',
+        greeting: 'היי, Memo Usera',
         monthlyBalance: 'יתרה חודשית: ₪61.02',
         balanceDisclaimer: '* יתרת התקציב בפועל כפופה למדיניות המעסיק',
         chargedAmountTitle: 'הסכום לחיוב בסיבוס:',
@@ -19,7 +19,7 @@ export const TRANSLATIONS = {
         switchLang: 'עברית'
     },
     en: {
-        greeting: 'Hi, Alex Puschinsky',
+        greeting: 'Hi, Memo Usera',
         monthlyBalance: 'Monthly Balance: ₪61.02',
         balanceDisclaimer: '* Actual budget balance subject to employer policy',
         chargedAmountTitle: 'Amount to charge in Cibus:',

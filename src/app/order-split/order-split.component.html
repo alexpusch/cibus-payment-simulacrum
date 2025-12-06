@@ -11,8 +11,9 @@
         </tr>
     </table>
 
-    <!-- My Payment Row -->
+    <!-- Main Split Table -->
     <table *ngIf="isSplitActive">
+        <!-- My Payment Row -->
         <tr class="hid">
             <td colspan="2">
                 <hr>
@@ -28,54 +29,46 @@
                 <input title="" type="number" class="split-price" [(ngModel)]="myShare">₪
             </td>
         </tr>
-    </table>
 
-    <!-- Friends Rows -->
-    <table *ngFor="let friend of participants; let i = index" class="ng-star-inserted">
-        <tr class="hid">
-            <td colspan="2">
-                <hr>
-            </td>
-        </tr>
-        <tr class="hid">
-            <td>
-                <div class="plus del cib-hand" title="מחיקה" (click)="removeFriend(i)">
-                    x
-                </div>
-
-                <!-- If friend has name selected -->
-                <span *ngIf="friend.name">{{ friend.name }}</span>
-
-                <!-- If no name, show dropdown trigger -->
-                <!-- Doing a simplified custom dropdown to avoid Angular Material dep for now, as user didn't ask for Material specifically, but the HTML has mat-menu-item. I'll use a native select or a custom div-based dropdown. 
-             User HTML: <span class="mat-menu-trigger ..."> בחירת חבר/ה ... <mat-menu> ... -->
-                <!-- I'll use a simple pure HTML dropdown logic or a select for simplicity, but styles matter. -->
-                <!-- I'll implement a custom dropdown toggle since I have the logic. -->
-
-                <div class="dropdown-wrapper" (clickOutside)="friend.isOpen = false">
-                    <span *ngIf="!friend.name" class="mat-menu-trigger cib-hand hid"
-                        (click)="friend.isOpen = !friend.isOpen">
-                        {{ languageService.text.chooseFriend }} <div class="dd-arrow"></div>
-                    </span>
-
-                    <!-- Dropdown Menu (Simplified) -->
-                    <div class="friend-dropdown" *ngIf="!friend.name && friend.isOpen">
-                        <button class="friends-menu-item" *ngFor="let fName of getAvailableFriends()"
-                            (click)="selectFriend(friend, fName); friend.isOpen = false">
-                            <span>{{ fName }}</span>
-                        </button>
+        <!-- Friends Rows -->
+        <ng-container *ngFor="let friend of participants; let i = index">
+            <tr class="hid">
+                <td colspan="2">
+                    <hr>
+                </td>
+            </tr>
+            <tr class="hid">
+                <td>
+                    <div class="plus del cib-hand" title="מחיקה" (click)="removeFriend(i)">
+                        x
                     </div>
-                </div>
 
-            </td>
-            <td style="direction: rtl!important;">
-                <input title="" type="number" class="split-price" [id]="'price-' + i" [(ngModel)]="friend.amount">₪
-            </td>
-        </tr>
-    </table>
+                    <!-- If friend has name selected -->
+                    <span *ngIf="friend.name">{{ friend.name }}</span>
 
-    <!-- Add Friend Button -->
-    <table *ngIf="isSplitActive">
+                    <!-- If no name, show dropdown trigger -->
+                    <div class="dropdown-wrapper" (clickOutside)="friend.isOpen = false">
+                        <span *ngIf="!friend.name" class="mat-menu-trigger cib-hand hid"
+                            (click)="friend.isOpen = !friend.isOpen">
+                            {{ languageService.text.chooseFriend }} <div class="dd-arrow"></div>
+                        </span>
+
+                        <!-- Dropdown Menu (Simplified) -->
+                        <div class="friend-dropdown" *ngIf="!friend.name && friend.isOpen">
+                            <button class="friends-menu-item" *ngFor="let fName of getAvailableFriends()"
+                                (click)="selectFriend(friend, fName); friend.isOpen = false">
+                                <span>{{ fName }}</span>
+                            </button>
+                        </div>
+                    </div>
+                </td>
+                <td style="direction: rtl!important;">
+                    <input title="" type="number" class="split-price" [id]="'price-' + i" [(ngModel)]="friend.amount">₪
+                </td>
+            </tr>
+        </ng-container>
+
+        <!-- Add Friend Button -->
         <tr class="hid">
             <td colspan="2">
                 <hr>
@@ -85,8 +78,7 @@
             <td colspan="2">
                 <a (click)="canAddFriend() && addFriend()" class="cib-hand"
                     [attr.disabled]="!canAddFriend() ? true : null">
-                    {{
-                    languageService.text.addFriends }}
+                    {{ languageService.text.addFriends }}
                 </a>
             </td>
         </tr>
