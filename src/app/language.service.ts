@@ -16,7 +16,7 @@ export const TRANSLATIONS = {
         confirmPayment: 'אישור התשלום באמצעות סיבוס',
         accessibility: 'הצהרת נגישות',
         logout: 'יציאה מהחשבון',
-        switchLang: 'English'
+        switchLang: 'עברית'
     },
     en: {
         greeting: 'Hi, Alex Puschinsky',
@@ -31,7 +31,7 @@ export const TRANSLATIONS = {
         confirmPayment: 'Confirm payment via Cibus',
         accessibility: 'Accessibility Statement',
         logout: 'Logout',
-        switchLang: 'עברית'
+        switchLang: 'English'
     }
 };
 

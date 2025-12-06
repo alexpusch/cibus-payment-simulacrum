@@ -52,16 +52,18 @@
                 <!-- I'll use a simple pure HTML dropdown logic or a select for simplicity, but styles matter. -->
                 <!-- I'll implement a custom dropdown toggle since I have the logic. -->
 
-                <span *ngIf="!friend.name" class="mat-menu-trigger cib-hand hid"
-                    (click)="friend.isOpen = !friend.isOpen">
-                    {{ languageService.text.chooseFriend }} <div class="dd-arrow"></div>
-                </span>
+                <div class="dropdown-wrapper" (clickOutside)="friend.isOpen = false">
+                    <span *ngIf="!friend.name" class="mat-menu-trigger cib-hand hid"
+                        (click)="friend.isOpen = !friend.isOpen">
+                        {{ languageService.text.chooseFriend }} <div class="dd-arrow"></div>
+                    </span>
 
-                <!-- Dropdown Menu (Simplified) -->
-                <div class="friend-dropdown" *ngIf="!friend.name && friend.isOpen">
-                    <div *ngFor="let fName of getAvailableFriends()"
-                        (click)="selectFriend(friend, fName); friend.isOpen = false" class="friend-item">
-                        {{ fName }}
+                    <!-- Dropdown Menu (Simplified) -->
+                    <div class="friend-dropdown" *ngIf="!friend.name && friend.isOpen">
+                        <button class="friends-menu-item" *ngFor="let fName of getAvailableFriends()"
+                            (click)="selectFriend(friend, fName); friend.isOpen = false">
+                            <span>{{ fName }}</span>
+                        </button>
                     </div>
                 </div>
 

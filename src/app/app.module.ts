@@ -11,6 +11,7 @@ import { ChargedAmountComponent } from './charged-amount/charged-amount.componen
 import { OrderSplitComponent } from './order-split/order-split.component';
 import { ToggleButtonComponent } from './toggle-button/toggle-button.component';
 import { LanguageSwitchComponent } from './language-switch/language-switch.component';
+import { ClickOutsideDirective } from './click-outside.directive';
 
 @NgModule({
   declarations: [
@@ -21,7 +22,8 @@ import { LanguageSwitchComponent } from './language-switch/language-switch.compo
     ChargedAmountComponent,
     OrderSplitComponent,
     ToggleButtonComponent,
-    LanguageSwitchComponent
+    LanguageSwitchComponent,
+    ClickOutsideDirective
   ],
   imports: [
     BrowserModule,

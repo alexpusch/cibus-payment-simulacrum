@@ -22,9 +22,7 @@ export class OrderSplitComponent {
 
   // Mock list of friends from user request
   allFriends = [
-    'Amit Kol', 'Asaf Sharf', 'Boris Buhin', 'Chufeng Wu',
-    'Dalit Gliksman', 'Daniel Kopolovich', 'Elad Malka',
-    'Gilad Erlich', 'Goni Zahavy'
+    'Chewbacca', 'Han Solo', 'Leia Organa Solo', 'Luke Skywalker'
   ];
 
   constructor(public languageService: LanguageService) {
