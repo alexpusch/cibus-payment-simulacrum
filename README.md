@@ -1,4 +1,7 @@
-# CibusPayment
+# Cibus Payment Simulacrum
+
+A clone of Cibus/Wolt payment screen. A util for developing [pimp-my-wolt](https://github.com/amitmarx/pimp-my-wolt) chrome extension.
+
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.16.
 
