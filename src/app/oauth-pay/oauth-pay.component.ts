@@ -7,5 +7,11 @@ import { LanguageService } from '../language.service';
   styleUrls: ['./oauth-pay.component.css']
 })
 export class OauthPayComponent {
+  isProcessing = false;
+
   constructor(public languageService: LanguageService) { }
+
+  onSplitProcessing(isProcessing: boolean) {
+    this.isProcessing = isProcessing;
+  }
 }

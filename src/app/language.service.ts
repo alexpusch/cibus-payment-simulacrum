@@ -26,9 +26,9 @@ export const TRANSLATIONS = {
         creditCardCharge: '(Amount to be charged to your credit card: ₪85.28)',
         splitTitle: 'Split payment with friends',
         myCharge: 'My Charge',
-        addFriends: 'Add friends to split',
-        chooseFriend: 'Choose Friend',
-        confirmPayment: 'Confirm payment via Cibus',
+        addFriends: 'Add friends to sharing',
+        chooseFriend: 'Choose friend',
+        confirmPayment: 'Order with Cibus',
         accessibility: 'Accessibility Statement',
         logout: 'Logout',
         switchLang: 'English'

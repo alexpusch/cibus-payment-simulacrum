@@ -6,6 +6,12 @@ body {
     background-color: #f4f6f8;
 }
 
+app-order-split {
+    display: block;
+    padding: 5px 15%;
+    margin-bottom: 15px;
+}
+
 .cib-btn {
     width: 100%;
     padding: 15px;
@@ -38,12 +44,12 @@ body {
 
 .container.cib_input {
     background: white;
-    padding: 20px;
     border-radius: 8px;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
 .main {
+    text-align: center;
     max-width: 500px;
     margin: 20px auto;
 }

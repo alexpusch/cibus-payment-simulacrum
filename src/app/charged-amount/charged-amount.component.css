@@ -1,0 +1,32 @@
+.charged-amount {
+    min-height: 50px;
+    background-color: #231B49;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.charged-amount .title {
+    font-size: x-large;
+    color: #fff;
+    font-weight: bold;
+    min-height: 50px;
+    align-content: center;
+}
+
+.charged-amount .amount {
+    color: #FF6770;
+    font-size: 30px;
+    font-weight: bold;
+    min-height: 50px;
+    align-content: center;
+}
+
+.charged-amount p {
+    color: #fff;
+    width: 100%;
+    text-align: center;
+    margin: 0 0 10px 0;
+}

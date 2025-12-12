@@ -6,9 +6,10 @@
         <br>
         <app-charged-amount></app-charged-amount>
         <br>
-        <app-order-split class="ng-star-inserted"></app-order-split>
+        <app-order-split class="ng-star-inserted" (splitProcessing)="onSplitProcessing($event)"></app-order-split>
         <br>
-        <button class="cib-btn cib-pink-grad"> {{ languageService.text.confirmPayment }} </button>
+        <button class="cib-btn cib-pink-grad" [disabled]="isProcessing"> {{ languageService.text.confirmPayment }}
+        </button>
         <br>
         <p class="footer">
             <a target="_self" href="#">{{ languageService.text.accessibility }}</a>

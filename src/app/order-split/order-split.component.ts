@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, Output, EventEmitter } from '@angular/core';
 import { LanguageService } from '../language.service';
 
 interface Friend {
@@ -49,9 +49,18 @@ export class OrderSplitComponent {
     this.calculateSplit();
   }
 
+  @Output() splitProcessing = new EventEmitter<boolean>();
+
   selectFriend(participant: Friend, name: string) {
-    participant.name = name;
-    this.calculateSplit();
+    // Simulate HTTP request start
+    this.splitProcessing.emit(true);
+
+    setTimeout(() => {
+      participant.name = name;
+      this.calculateSplit();
+      // Simulate HTTP request end
+      this.splitProcessing.emit(false);
+    }, 300);
   }
 
   calculateSplit() {
